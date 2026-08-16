@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cinzel', 'Playfair Display', serif;
+    --font-script: 'Great Vibes', cursive;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #05070f;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+/* Luxury Gold & Metallic Text Gradients */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef08a 25%, #eab308 55%, #ca8a04 80%, #996515 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-silver-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 50%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-gold-gradient {
+  border-image: linear-gradient(to bottom right, #fef08a, #ca8a04, #854d0e) 1;
+}
+
+/* Subtle Golden Ambient Glow */
+.gold-glow {
+  box-shadow: 0 0 35px -5px rgba(234, 179, 8, 0.25);
+}
+
+.gold-glow-lg {
+  box-shadow: 0 0 60px -10px rgba(234, 179, 8, 0.35);
+}
+
+.gold-rim {
+  box-shadow: inset 0 0 0 1px rgba(254, 240, 138, 0.25), 0 20px 50px -10px rgba(0, 0, 0, 0.7);
+}
+
+/* Candle flame animations */
+@keyframes flameFlicker {
+  0%, 100% {
+    transform: scale(1) rotate(-1deg);
+    opacity: 0.95;
+  }
+  25% {
+    transform: scale(1.08, 1.15) rotate(2deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.95, 0.92) rotate(-2deg);
+    opacity: 0.88;
+  }
+  75% {
+    transform: scale(1.04, 1.08) rotate(1deg);
+    opacity: 0.98;
+  }
+}
+
+.animate-flame {
+  animation: flameFlicker 1.8s infinite ease-in-out alternate;
+  transform-origin: bottom center;
+}
+
+/* 3D Gift Box Perspective */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+/* Floating element drift */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+/* Custom scrollbar for gallery and modals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #273549;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d97706;
+}

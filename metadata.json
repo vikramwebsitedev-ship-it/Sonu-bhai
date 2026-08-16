@@ -1,0 +1,6 @@
+{
+  "name": "Brother's Birthday Tribute",
+  "description": "A luxury cinematic birthday experience and tribute dedicated to a brother with interactive cake, countdown, memories gallery, surprise gift, appreciation cards, and personal messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
